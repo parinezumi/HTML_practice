@@ -1,4 +1,4 @@
-<html>
+<html lang="ja">
 <head> 
     <title>試し</title>
 
@@ -17,10 +17,18 @@
             font-weight: 400;
             font-style: normal;
         }
-
         #orange
         {
             color: rgb(255, 162, 0);
+            font-weight: normal;
+        }
+        h1
+        {
+            font-weight: normal;
+        }
+        h3
+        {
+            color: rgb(124, 185, 238);
         }
     </style>
 </head>
@@ -31,7 +39,26 @@
     <a href="https://youtube.com">Youtube</a>
     <h2 id ="orange">ドット絵↓</h2>
     <a href="https://deltarune.jp/">
-    <img src="kris battle animation comp.gif" alt="" width="320" height="320">
+    <img src="kris battle animation comp.gif" alt="" width="320" height="320"><br>
     </a>
+    <input type="text" placeholder="入力">
+    <button onclick="counter(event)">カウント</button>
+    <button onclick="reset(event)">リセット</button>
+    <h3 id="msg">あいうえお</p>
+    <script>
+        let p = document.querySelector("#msg")
+        let count = 0
+        p.textContent = "カウントします"
+        function counter(event)
+        {
+            count ++
+            p.textContent = count
+        }
+        function reset(event)
+        {
+            count = 0
+            p.textContent = count
+        }
+    </script>
 </body>
 </html>
